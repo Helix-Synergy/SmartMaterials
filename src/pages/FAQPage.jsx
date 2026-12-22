@@ -10,22 +10,22 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is SMARTMATERIALS-2026?",
+    question: "What is SMARTMATERIALS-2027?",
     answer:
-      "SMARTMATERIALS-2026, officially titled the “Smart Materials, Nanotech & Advanced Manufacturing Congress”, is a leading international conference organized by Helix Conferences. It brings together researchers, innovators, industry leaders, and startups to explore breakthroughs in smart materials, nanotechnology, and advanced manufacturing techniques.",
+      "SMARTMATERIALS-2027, officially titled the “Smart Materials, Nanotech & Advanced Manufacturing Congress”, is a leading international conference organized by Helix Conferences. It brings together researchers, innovators, industry leaders, and startups to explore breakthroughs in smart materials, nanotechnology, and advanced manufacturing techniques.",
   },
   {
-    question: "When and where will SMARTMATERIALS-2026 take place?",
+    question: "When and where will SMARTMATERIALS-2027 take place?",
     answer:
-      "SMARTMATERIALS-2026 will be held on October 22–23, 2026, in Osaka, Japan.",
+      "SMARTMATERIALS-2027 will be held on September 24–25, 2027, in Osaka, Japan.",
   },
   {
-    question: "What are the key highlights of SMARTMATERIALS-2026?",
+    question: "What are the key highlights of SMARTMATERIALS-2027?",
     answer:
       "Keynote sessions by global experts, technical workshops, panel discussions, live technology demonstrations, startup showcases, and high-impact networking opportunities.",
   },
   {
-    question: "What topics and tracks are covered at SMARTMATERIALS-2026?",
+    question: "What topics and tracks are covered at SMARTMATERIALS-2027?",
     answer: (
       <>
         Explore the complete list of conference tracks here:{" "}
@@ -35,7 +35,7 @@ export const faqData = [
           rel="noopener noreferrer"
           className="text-blue-600 underline"
         >
-          SMARTMATERIALS-2026 Tracks
+          SMARTMATERIALS-2027 Tracks
         </a>
         .
       </>
@@ -72,14 +72,14 @@ export const faqData = [
     ),
   },
   {
-    question: "Who should attend SMARTMATERIALS-2026?",
+    question: "Who should attend SMARTMATERIALS-2027?",
     answer:
       "Researchers, materials scientists, nanotechnology experts, engineers, innovators, industrial designers, startup founders, and academicians.",
   },
   {
     question: "How many participants are expected?",
     answer:
-      "SMARTMATERIALS-2026 is expected to host 200+ international participants, including speakers, delegates, exhibitors, and sponsors.",
+      "SMARTMATERIALS-2027 is expected to host 200+ international participants, including speakers, delegates, exhibitors, and sponsors.",
   },
   {
     question: "Is there a registration fee?",
@@ -113,7 +113,7 @@ const Faq = () => {
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-8">
-      <h2 className="text-3xl font-bold mb-6 text-center">Frequently Asked Questions</h2>
+      <h1 className="text-3xl font-bold mb-6 text-center">Frequently Asked Questions</h1>
       {faqData.map((item, index) => (
         <div key={index} className="border-b border-gray-300 mb-4">
           <button
