@@ -24,10 +24,10 @@ import banner from "./assets/banner.webp"
 import ChatbotWidget from "./components/Chatbot/ChatbotWidget";
 
 const pageMetadata = {
-  "/": ["Smart Materials & Nanotechnology Congress | Helix Conferences", "Explore the Smart Materials, Nanotech & Advanced Manufacturing Congress by Helix Conferences, bringing together materials researchers, engineers and industry innovators."],
+  "/": ["Smart Materials, Nanotech & Advanced Manufacturing Congress | Helix Conferences", "Explore the Smart Materials, Nanotech & Advanced Manufacturing Congress by Helix Conferences, bringing together materials researchers, engineers and industry innovators."],
   "/executive-panel-members/": ["Scientific & Executive Committee | Smart Materials Congress", "Meet the scientific and executive committee associated with the Smart Materials, Nanotech & Advanced Manufacturing Congress."],
   "/smartmaterials-orators": ["Speakers & Orators | Smart Materials Congress", "Discover speakers and invited experts featured in the Smart Materials, Nanotech & Advanced Manufacturing Congress."],
-  "/about-smartmaterials": ["About the Smart Materials Congress | Helix Conferences", "Learn about the Smart Materials, Nanotech & Advanced Manufacturing Congress and its focus on materials innovation."],
+  "/about-smartmaterials": ["About the Smart Materials, Nanotech & Advanced Manufacturing Congress | Helix Conferences", "Learn about the Smart Materials, Nanotech & Advanced Manufacturing Congress and its focus on materials innovation."],
   "/smartmaterials-event-schedule": ["Conference Schedule | Smart Materials Congress", "Review the programme and session schedule for the Smart Materials, Nanotech & Advanced Manufacturing Congress."],
   "/venue": ["Conference Venue | Smart Materials Congress", "Find venue and location information for the Smart Materials, Nanotech & Advanced Manufacturing Congress."],
   "/contact": ["Contact the Organizers | Smart Materials Congress", "Contact Helix Conferences for enquiries about the Smart Materials, Nanotech & Advanced Manufacturing Congress."],
@@ -41,7 +41,7 @@ const pageMetadata = {
 function PageMetadata() {
   const location = useLocation();
   useEffect(() => {
-    const [title, description] = pageMetadata[location.pathname] || ["Smart Materials Congress | Helix Conferences", "Information about the Smart Materials, Nanotech & Advanced Manufacturing Congress organized by Helix Conferences."];
+    const [title, description] = pageMetadata[location.pathname] || ["Smart Materials, Nanotech & Advanced Manufacturing Congress | Helix Conferences", "Information about the Smart Materials, Nanotech & Advanced Manufacturing Congress organized by Helix Conferences."];
     const canonicalUrl = "https://smartmaterials.helixconferences.com" + location.pathname;
     document.title = title;
     const setMeta = (selector, attribute, value) => {
