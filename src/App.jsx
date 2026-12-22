@@ -42,7 +42,7 @@ function PageMetadata() {
   const location = useLocation();
   useEffect(() => {
     const [title, description] = pageMetadata[location.pathname] || ["Smart Materials Congress | Helix Conferences", "Information about the Smart Materials, Nanotech & Advanced Manufacturing Congress organized by Helix Conferences."];
-    const canonicalUrl = window.location.origin + location.pathname;
+    const canonicalUrl = "https://smartmaterials.helixconferences.com" + location.pathname;
     document.title = title;
     const setMeta = (selector, attribute, value) => {
       let element = document.head.querySelector(selector);
